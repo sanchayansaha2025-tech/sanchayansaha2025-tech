@@ -1,0 +1,61 @@
+{
+ "username": "sanchayansaha2025-tech",
+ "name": "Sanchayan Saha",
+ "accent": "#00D4FF",
+ "roles": [
+  "AI/ML Developer",
+  "Full-Stack Developer",
+  "Python Developer"
+ ],
+ "chips": [
+  "@sanchayansaha2025-tech",
+  "hackathon builder"
+ ],
+ "headlines": [
+  "I build intelligent applications.",
+  "Exploring Generative AI, LLMs and RAG.",
+  "Turning ideas into practical solutions."
+ ],
+ "about": "Aspiring AI/ML and Full-Stack Developer passionate about building intelligent applications and solving real-world problems. Interested in Generative AI, LLMs, Machine Learning and modern software development. I enjoy experimenting with emerging tech and joining hackathons.",
+ "now": "LangChain apps, RAG, Deep Learning, DSA and FastAPI.",
+ "links": [
+  {
+   "kind": "github",
+   "label": "GitHub",
+   "handle": "sanchayansaha2025-tech",
+   "url": "https://github.com/sanchayansaha2025-tech"
+  }
+ ],
+ "work_subtitle": "things I built",
+ "projects": [
+  {
+   "repo": "PENELOPE",
+   "description": "AI flash-flood prediction and early warning for mountain catchments.",
+   "language": "Python",
+   "language_color": "#3572A5",
+   "url": "https://github.com/sanchayansaha2025-tech/Penelope"
+  },
+  {
+   "repo": "Recovery Ring",
+   "description": "Synthetic-data prototype that traces UPI fraud rings, with human approval.",
+   "language": "JavaScript",
+   "language_color": "#f1e05a",
+   "url": "https://github.com/sanchayansaha2025-tech/recovery-ring"
+  },
+  {
+   "repo": "Prompt Firewall",
+   "description": "Layered rules and DistilBERT firewall against prompt injection.",
+   "language": "Python",
+   "language_color": "#3572A5",
+   "url": "https://github.com/sanchayansaha2025-tech/prompt-firewall"
+  },
+  {
+   "repo": "CareLoop",
+   "description": "Flags hospital schedule clashes and duplicate lab orders for staff.",
+   "language": "TypeScript",
+   "language_color": "#3178c6",
+   "url": "https://github.com/sanchayansaha2025-tech/careloop"
+  }
+ ],
+ "tools": []
+}
